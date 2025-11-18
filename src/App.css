@@ -3,23 +3,27 @@
 }
 
 .App-logo {
-  height: 40vmin;
+  height: 120px;         /* cleaner fixed height (replace 10vmin) */
   pointer-events: none;
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+    animation: App-logo-spin infinite 10s linear;
   }
 }
 
 .App-header {
   background-color: #282c34;
-  min-height: 100vh;
+  min-height: 20vh;
+
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  flex-direction: row;      /* put words + image on same row */
+  align-items: center;      /* vertically center */
+  justify-content: center;  /* horizontally center */
+
+  gap: 12px;                /* spacing between Math / logo / Quiz */
+
   font-size: calc(10px + 2vmin);
   color: white;
 }

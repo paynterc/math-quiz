@@ -1,0 +1,162 @@
+.quiz-summary-container {
+  text-align: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.quiz-row {
+  width: 70%;              /* reduce row width */
+  margin: 0 auto;          /* center each row */
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  text-align: center;        /* keep internal text left-aligned for readability */
+}
+
+/* Optional: make the list spacing consistent */
+.quiz-summary-container .space-y-2 > * {
+  margin-bottom: 10px;
+}
+
+.bg-green-200 {
+  background-color: #bbf7d0; /* Tailwind green-200 */
+}
+
+.bg-red-200 {
+  background-color: #fecaca; /* Tailwind red-200 */
+}
+
+.text-green { color: green; }
+.text-red { color: red; }
+
+
+.quiz-summary-container  .quiz-question {
+  font-size: 32px;      /* at least 32px as requested */
+  font-weight: bold;
+}
+
+
+
+
+.quiz-restart-button {
+  background-color: #2563eb; /* blue-600 */
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  margin: .5em
+}
+
+
+
+.quiz-setup-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.quiz-setup-container h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.quiz-setup-container label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  font-weight: 600;
+  gap: 6px;
+}
+
+.quiz-setup-container input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+
+  width: 25%;
+  max-width: 200px;     /* keeps the field from becoming too wide */
+  margin: 0 auto;       /* centers the field horizontally */
+
+  font-size: 32px;      /* your larger text */
+  text-align: center;   /* center the number inside the field */
+}
+
+.quiz-setup-button {
+  background-color: #2563eb; /* blue-600 */
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.quiz-setup-button:hover {
+  background-color: #1e4fc4; /* darker blue */
+}
+
+
+/* Container for the active question view */
+.quiz-question-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Large question text */
+.quiz-question {
+  font-size: 32px;      /* at least 32px as requested */
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+/* Answer input styled same as setup inputs */
+.quiz-answer-input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+
+  width: 50%;
+  max-width: 200px;
+  margin: 0 auto;       /* center the field */
+  
+  font-size: 32px;
+  text-align: center;
+}
+
+/* Submit button styled like Start button */
+.quiz-answer-button {
+  background-color: #16a34a;   /* green-600 */
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+  width: 50%;
+  max-width: 200px;
+  margin: 0 auto;
+}
+
+.quiz-answer-button:hover {
+  background-color: #13833d;
+}
